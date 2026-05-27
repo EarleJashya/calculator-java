@@ -44,7 +44,7 @@ public class Calculator {
             int output = subtraction(numbers[0], numbers[1]);
             result = "The difference is: " + output;
         } else {
-            result = "Exiting the calculator, bye bye!";
+            result = "Exit the program";
         }
 
         return result;
